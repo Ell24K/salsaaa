@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Salsaa 💕</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== LOADING SCREEN (IMUT BANGET) ===== -->
+  <div class="loading" id="loading">
+    <div class="loading-card">
+      <div class="avatar">
+        <img src="https://cdn-icons-png.flaticon.com/512/616/616516.png" alt="cute bear" class="bear-icon">
+        <span class="heart-bubble">❤️</span>
+      </div>
+      <h1 class="cute-title">Salsaa</h1>
+      <p class="cute-sub">yang paling manis sedunia</p>
+      
+      <div class="loading-bar-container">
+        <div class="loading-bar" id="loadingBar"></div>
+      </div>
+      
+      <p class="loading-text" id="loadingText">0%</p>
+      
+      <button class="cute-button" id="enterBtn" disabled>
+        <span>Masuk Yuk</span>
+        <span class="btn-emoji">💕</span>
+      </button>
+    </div>
+    
+    <!-- Bintang-bintang lucu -->
+    <div class="floating-candies">
+      <span>🍭</span><span>🧁</span><span>🍰</span><span>🍬</span><span>🍫</span>
+    </div>
+  </div>
+
+  <!-- ===== MAIN APP ===== -->
+  <main class="app" id="app">
+    <!-- Background gradien lucu -->
+    <div class="cute-bg">
+      <div class="cloud cloud1">☁️</div>
+      <div class="cloud cloud2">☁️</div>
+      <div class="cloud cloud3">☁️</div>
+    </div>
+
+    <!-- Kontainer utama -->
+    <div class="main-container">
+      
+      <!-- Halaman 1: Tanggal & Salsabilaa (HALAMAN UTAMA) -->
+      <div class="page active" id="page0">
+        <div class="page-content">
+          <div class="sticker">🌸</div>
+          <h2 class="name-title">Salsabilaa</h2>
+          
+          <div class="date-card">
+            <div class="date-icon">📅</div>
+            <div class="date-big" id="dateDisplay"></div>
+            <div class="time-medium" id="timeDisplay"></div>
+            <div class="greeting-cute" id="greetingDisplay"></div>
+          </div>
+          
+          <div class="cute-message">
+            <p>setiap detik bersamamu<br>adalah hadiah terindah 💝</p>
+          </div>
+          
+          <!-- Tombol navigasi ke halaman berikutnya -->
+          <button class="next-page-btn" id="toPage1Btn">
+            <span>Lihat Pesan</span>
+            <span class="arrow">→</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Halaman 2: Aku -->
+      <div class="page" id="page1">
+        <div class="page-content">
+          <button class="back-btn" id="backToPage0Btn">←</button>
+          <h2 class="page-title">Aku</h2>
+          <div class="photo-frame">
+            <img src="gambar/gambar1.jpg" alt="Aku" class="photo" loading="lazy">
+          </div>
+          <div class="speech-bubble">
+            <p>Aku butuh kamu seperti jantung membutuhkan detak. Aku menginginkanmu seperti gurun mengharapkan hujan.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Halaman 3: Sayang -->
+      <div class="page" id="page2">
+        <div class="page-content">
+          <button class="back-btn" id="backToPage0Btn2">←</button>
+          <h2 class="page-title">Sayang</h2>
+          <div class="photo-frame">
+            <img src="gambar/gambar2.jpg" alt="Sayang" class="photo" loading="lazy">
+          </div>
+          <div class="speech-bubble">
+            <p>Aku menyayangimu bukan karena siapa dirimu, tapi karena apa yang terjadi saat aku bersamamu.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Halaman 4: Kamu -->
+      <div class="page" id="page3">
+        <div class="page-content">
+          <button class="back-btn" id="backToPage0Btn3">←</button>
+          <h2 class="page-title">Kamu</h2>
+          <div class="photo-frame">
+            <img src="gambar/gambar3.jpg" alt="Kamu" class="photo" loading="lazy">
+          </div>
+          <div class="speech-bubble">
+            <p>Aku selalu berharap dapat hadir di setiap mimpi indahmu. Aku akan selalu merindukanmu.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Indikator halaman (dots) -->
+    <div class="page-dots">
+      <span class="dot active" data-page="0"></span>
+      <span class="dot" data-page="1"></span>
+      <span class="dot" data-page="2"></span>
+      <span class="dot" data-page="3"></span>
+    </div>
+
+    <!-- Kontrol audio (imut) -->
+    <button class="audio-cute" id="audioBtn">🔊</button>
+    <audio id="bgAudio" loop preload="auto">
+      <source src="audio/audio.mp3" type="audio/mpeg">
+    </audio>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
